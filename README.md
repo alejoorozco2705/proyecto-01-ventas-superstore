@@ -234,3 +234,7 @@ proyecto-01-ventas-superstore/
 │   └── tema_oscuro_v2.json                   → tema de colores del reporte
 └── imagenes/                                 → capturas del dashboard
 ```
+## Contacto 
+Nombre: Alejo Orozco Medina
+Gmail: alejoorozco2026@gmail.com
+Linkedin: https://www.linkedin.com/in/alejo-orozco-medina-aa761130b/
