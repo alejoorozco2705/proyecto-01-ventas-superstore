@@ -63,7 +63,7 @@ Los títulos de los gráficos afirman la conclusión de cada uno. Los que depend
 
 ## Datos
 
-- **Fuente:** dataset público *Sample Superstore*, publicado en Kaggle. Es un dataset de ejemplo creado por Tableau, no datos de una empresa real.
+- **Fuente:** dataset público *Sample Superstore*(https://www.kaggle.com/datasets/naveenkumar20bps1137/sample-superstore), publicado en Kaggle. Es un dataset de ejemplo creado por Tableau, no datos de una empresa real.
 - **Tamaño original:** 9.994 registros y 19 columnas.
 - **Período:** 03/01/2014 al 30/12/2017 (fecha de pedido).
 - **Granularidad:** cada fila es un producto dentro de un pedido. Un mismo `order_id` puede repetirse; por eso hay 9.993 líneas, pero 5.009 pedidos y 793 clientes.
