@@ -235,6 +235,6 @@ proyecto-01-ventas-superstore/
 └── imagenes/                                 → capturas del dashboard
 ```
 ## Contacto 
-Nombre: Alejo Orozco Medina
-Gmail: alejoorozco2026@gmail.com
-Linkedin: https://www.linkedin.com/in/alejo-orozco-medina-aa761130b/
+| Nombre: Alejo Orozco Medina
+| Gmail: alejoorozco2026@gmail.com
+| Linkedin: https://www.linkedin.com/in/alejo-orozco-medina-aa761130b/
