@@ -1,0 +1,33 @@
+{
+  "name": "Oscuro con acento rojo - Portfolio v2",
+  "dataColors": ["#4A4A53", "#9A9AA5", "#E5484D", "#FFFFFF", "#6B6B75", "#C9C9D1", "#FF8A8D", "#2E2E35"],
+  "background": "#18181D",
+  "foreground": "#F2F2F4",
+  "tableAccent": "#E5484D",
+  "good": "#9A9AA5",
+  "neutral": "#6B6B75",
+  "bad": "#E5484D",
+  "maximum": "#18181D",
+  "center": "#18181D",
+  "minimum": "#E5484D",
+  "textClasses": {
+    "callout": { "color": "#F2F2F4", "fontFace": "Segoe UI Light" },
+    "title": { "color": "#F2F2F4", "fontFace": "Segoe UI Semibold" },
+    "header": { "color": "#F2F2F4", "fontFace": "Segoe UI Semibold" },
+    "label": { "color": "#8E8E99", "fontFace": "Segoe UI" }
+  },
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [{ "color": { "solid": { "color": "#0F0F12" } }, "transparency": 0 }],
+        "outspace": [{ "color": { "solid": { "color": "#0F0F12" } }, "transparency": 0 }]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [{ "show": true, "color": { "solid": { "color": "#18181D" } }, "transparency": 0 }],
+        "title": [{ "show": true, "fontColor": { "solid": { "color": "#F2F2F4" } }, "fontSize": 11 }]
+      }
+    }
+  }
+}
